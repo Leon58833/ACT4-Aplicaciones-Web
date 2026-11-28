@@ -506,3 +506,86 @@ h2 {
     height: 100%;
     border: none;
 }
+
+/* ===== BIBLIOGRAFÍA ===== */
+
+.bibliografia {
+    max-width: 1150px;
+    margin: auto;
+    padding: 70px 5%;
+}
+
+.bibliografia-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.bibliografia-intro h2 {
+    color: var(--forest);
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.bibliografia-intro p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(23, 63, 50, 0.10);
+}
+
+.tabla-bibliografia {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    background-color: var(--paper);
+    text-align: left;
+}
+
+.tabla-bibliografia th {
+    background-color: var(--forest);
+    color: white;
+    padding: 18px;
+    border: 1px solid var(--forest-dark);
+}
+
+.tabla-bibliografia td {
+    padding: 18px;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    line-height: 1.6;
+}
+
+.tabla-bibliografia tbody tr:nth-child(even) {
+    background-color: var(--mint);
+}
+
+.tabla-bibliografia tbody tr:hover {
+    background-color: #D5E6D2;
+}
+
+.tabla-bibliografia a {
+    color: var(--leaf);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.tabla-bibliografia a:hover {
+    color: var(--forest-dark);
+}
+
+@media (max-width: 600px) {
+    .bibliografia {
+        padding: 45px 4%;
+    }
+
+    .bibliografia-intro h2 {
+        font-size: 2.1rem;
+    }
+}
