@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de gatos generados con inteligencia artificial">
+    <title>Galería - Felinos Imaginarios</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <a href="index.html" class="brand">
+        <span class="brand-icon">✳</span>
+        THIS CATS DOES NOT EXIST
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="proyecto.html">El Proyecto</a>
+        <a href="proceso.html">Cómo Funciona</a>
+        <a href="bibliografia.html">Bibliografía</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="gallery-section section" id="galeria">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="eyebrow">Galería</p>
+
+                <h2>
+                    Conoce a los <em>Gatos</em>
+                </h2>
+
+                <p>
+                    Esta es una galería de los gatos creados usando
+                    <a href="https://huggingface.co/learn/computer-vision-course/en/unit5/generative-models/gans-vaes/stylegan"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <strong>StyleGAN</strong>
+                    </a>
+                    a partir de
+                    <a href="https://aws.amazon.com/es/sagemaker/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <strong>AWS SageMaker</strong>
+                    </a>.
+                    Es uno de los ejemplos de aplicación del análisis
+                    de datos para la creación de imágenes.
+                </p>
+            </div>
+
+            <button id="newCatsBtn" class="refresh-button">
+                ↻ Mezclar galería
+            </button>
+
+        </div>
+
+        <div id="galleryGrid" class="gallery-grid">
+            <!-- Las fotografías se cargan mediante script.js -->
+        </div>
+
+        <p class="gallery-hint">
+            Selecciona una fotografía para ampliarla.
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <a href="index.html" class="brand footer-brand">
+        ✳ Incluso la inteligencia artificial necesita Gatos
+    </a>
+
+    <p>Imágenes falsas para necesidades reales</p>
+
+    <a href="https://thesecatsdonotexist.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+        These Cats Do Not Exist ↗
+    </a>
+
+</footer>
+
+<!-- Ventana para ampliar fotografías -->
+
+<dialog id="lightbox" class="lightbox">
+
+    <button id="closeLightbox"
+            class="lightbox-close"
+            aria-label="Cerrar">
+        ×
+    </button>
+
+    <img id="lightboxImage"
+         src=""
+         alt="Gato imaginario">
+
+    <p id="lightboxCaption"></p>
+
+</dialog>
+
+</body>
+</html>
