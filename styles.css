@@ -1,0 +1,508 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+:root {
+    --forest: #173F32;
+    --forest-dark: #102D25;
+    --leaf: #477B58;
+    --sage: #A9C2A2;
+    --mint: #E4EEE2;
+    --cream: #F6F7EF;
+    --paper: #FFFEF9;
+    --ink: #1C3028;
+    --muted: #66776B;
+    --line: #D8E2D5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* NAVEGACIÓN */
+
+.site-header {
+    min-height: 78px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--forest);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+}
+
+.brand-icon {
+    color: var(--leaf);
+    font-size: 1.6rem;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+nav a:hover {
+    color: var(--leaf);
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 540px;
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    background: var(--cream);
+}
+
+.eyebrow {
+    color: var(--leaf);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.19em;
+}
+
+h1, h2 {
+    color: var(--forest-dark);
+    font-family: "Playfair Display", serif;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+h1 {
+    font-size: clamp(3rem, 5.5vw, 5rem);
+}
+
+h1 em, h2 em {
+    color: var(--leaf);
+    font-weight: 500;
+}
+
+.hero-description {
+    max-width: 490px;
+    color: var(--muted);
+}
+
+.primary-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 22px;
+    background: var(--forest);
+    color: white;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.primary-button:hover {
+    background: var(--leaf);
+    transform: translateY(-2px);
+}
+
+/* DECORACIÓN DE PORTADA */
+
+.hero-art {
+    position: relative;
+    min-height: 350px;
+    display: grid;
+    place-items: center;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 310px;
+    height: 310px;
+    background: var(--mint);
+}
+
+.circle-two {
+    width: 220px;
+    height: 220px;
+    border: 1px solid var(--leaf);
+}
+
+.hero-stamp {
+    z-index: 1;
+    width: 160px;
+    height: 160px;
+    display: grid;
+    place-content: center;
+    border: 1px solid var(--leaf);
+    border-radius: 50%;
+    color: var(--forest);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-align: center;
+    line-height: 1.8;
+    transform: rotate(-12deg);
+}
+
+.paw {
+    position: absolute;
+    color: var(--leaf);
+    font-size: 2.5rem;
+}
+
+.paw-one {
+    top: 12%;
+    left: 17%;
+}
+
+.paw-two {
+    right: 12%;
+    top: 23%;
+}
+
+.paw-three {
+    bottom: 12%;
+    left: 22%;
+}
+
+.hero-note {
+    position: absolute;
+    right: 0;
+    bottom: 5%;
+    color: var(--muted);
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+}
+
+/* SECCIONES */
+
+.section {
+    padding: 85px 10%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* GALERÍA */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-card {
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    border-radius: 6px;
+    background: var(--mint);
+    cursor: zoom-in;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.06);
+}
+
+.refresh-button {
+    padding: 13px 20px;
+    border: 1px solid var(--forest);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--forest);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.refresh-button:hover {
+    background: var(--forest);
+    color: white;
+}
+
+.gallery-hint {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-align: right;
+}
+
+/* SOBRE EL PROYECTO */
+
+.about-section {
+    background: var(--forest);
+    color: white;
+}
+
+.about-section h2 {
+    color: white;
+}
+
+.about-section h2 em {
+    color: var(--sage);
+}
+
+.about-section .eyebrow {
+    color: var(--sage);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+}
+
+.about-content {
+    color: #D4E2D5;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+}
+
+/* PROCESO */
+
+.process-section {
+    background: var(--cream);
+}
+
+.process-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.process-card {
+    min-height: 210px;
+    padding: 26px;
+    border: 1px solid var(--line);
+    background: white;
+}
+
+.step-number {
+    color: var(--leaf);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.process-card h3 {
+    margin-top: 22px;
+    color: var(--forest);
+    font-family: "Playfair Display", serif;
+    font-size: 1.5rem;
+}
+
+.process-card p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* PIE DE PÁGINA */
+
+.site-footer {
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    background: var(--forest-dark);
+    color: #D8E5D8;
+    font-size: 0.8rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.footer-brand {
+    color: white;
+}
+
+/* VISUALIZADOR */
+
+.lightbox {
+    width: min(92vw, 850px);
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+    background: var(--paper);
+}
+
+.lightbox::backdrop {
+    background: rgba(8, 27, 20, 0.85);
+}
+
+.lightbox img {
+    display: block;
+    max-width: 100%;
+    max-height: 75vh;
+    margin: auto;
+}
+
+.lightbox p {
+    text-align: center;
+    color: var(--muted);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: var(--forest);
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+
+@media (max-width: 800px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 560px) {
+
+    .site-header {
+        padding: 18px 6%;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .hero, .section {
+        padding: 55px 6%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .gallery-grid {
+        gap: 10px;
+    }
+
+    .process-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 28px 6%;
+    }
+
+}
+ 
+/*VIDEO*/
+
+.video-section {
+    background-color: #E4EEE2;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.video-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.video-container h2 {
+    color: #173F32;
+    margin-bottom: 15px;
+}
+
+.video-container p {
+    color: #66776B;
+    margin-bottom: 30px;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.video-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}

@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="ACtividad 4">
+
+    <title>Felinos Imaginarios</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- UI -->
+    <header class="site-header">
+
+        <a href="#inicio" class="brand">
+            <span class="brand-icon">✳</span>
+            THIS CATS DOES NOT EXIST<strong></strong>
+        </a>
+<!-- Botones superiores  -->
+        <nav>
+            <a href="#galeria">Galería</a>
+            <a href="#sobre">El Proyecto</a>
+            <a href="#proceso">Como Funciona</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- Primera pagina  -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    La creación de imágenes falsas
+                </p>
+
+                <h1>
+                    <em>Maullidos virtuales</em>
+                </h1>
+
+                <p class="hero-description">
+                    Esta es una pequeña galería dedicada a dar a 
+                  conocer la pagina 
+
+<a href="https://thesecatsdonotexist.com/" target="_blank" rel="noopener noreferrer">
+    <strong> These Cats Do Not Exist </strong>
+</a>
+y hacer una pequeña reflexión de como los Gatos ya se embarcaron en el mundo de la generación artificial mucho antes que los humanos
+                </p>
+
+                <a href="#galeria" class="primary-button">
+                    Explorar galería ↘
+                </a>
+
+            </div>
+
+<!-- Circulo tramador-->
+          
+            <div class="hero-art">
+
+                <div class="circle circle-one"></div>
+                <div class="circle circle-two"></div>
+
+                <div class="hero-stamp">
+                    Los  <br>
+                    Gatos <br>
+                    Virtuales
+                </div>
+
+                <span class="paw paw-one">✣</span>
+                <span class="paw paw-two">✣</span>
+                <span class="paw paw-three">✣</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Segunda pagina galeria -->
+        <section class="gallery-section section" id="galeria">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">Galeria</p>
+
+                    <h2>
+                        Conoce a los <em>Gatos</em>
+                    </h2>
+
+                    <p>
+Esta es una galería de los gatos creados usando
+                      
+<a href="https://huggingface.co/learn/computer-vision-course/en/unit5/generative-models/gans-vaes/stylegan" target="_blank" rel="noopener noreferrer">
+    <strong> StyleGAN </strong>
+</a>                      
+apartir
+<a href="https://aws.amazon.com/es/sagemaker/" target="_blank" rel="noopener noreferrer">
+    <strong> AWS SageMaker </strong>
+</a>
+ y es de los primeros usos del análisis de datos para la creación de imágenes
+                    </p>
+                </div>
+
+                <button id="newCatsBtn" class="refresh-button">
+                    ↻ Mezclar galería
+                </button>
+
+            </div>
+
+            <div id="galleryGrid" class="gallery-grid">
+                <!-- Carga de fotos -->
+            </div>
+
+            <p class="gallery-hint">
+                Selecciona una fotografía para ampliarla.
+            </p>
+
+        </section>
+
+
+        <!-- Tercera paguina  -->
+        <section class="about-section section" id="sobre">
+
+            <div class="about-grid">
+
+                <div>
+                    <p class="eyebrow">SOBRE EL PROYECTO</p>
+
+                    <h2>
+                        ¿Pueden existir
+                        <em>estos gatos?</em>
+                    </h2>
+                </div>
+
+                <div class="about-content">
+
+                    <p>
+                       Estas imágenes son parte de un de una demostración de como las ecuatoguineana previas a la inteligencia artificial moderna actúa como generadora de imágenes. En particular como estas tecnologías se usaban en un contexto mas de experimentación y entretenimiento a comparación de investigación formal 
+                    </p>
+
+                    <p>
+Si se desea saber como funciona a un nivel técnico se recomienda visitar la siguiente pagina web 
+                      
+<a href="https://devopstar.com/2019/02/25/generating-cats-with-stylegan-on-aws-sagemaker/" target="_blank" rel="noopener noreferrer">
+    <strong> Web </strong>
+</a>
+                      
+en la cual Ryan Hoover uno de los coautores de
+
+                      <a href="https://thesecatsdonotexist.com/" target="_blank" rel="noopener noreferrer">
+    <strong> These Cats Do Not Exist </strong>
+</a>
+                      
+                      explica el proceso
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Paguina 4 -->
+        <section class="process-section section" id="proceso">
+
+            <p class="eyebrow">UNA MIRADA AL PROCESO</p>
+
+            <h2>
+                De los datos a la <em>imagen</em>
+            </h2>
+
+            <div class="process-cards">
+
+                <article class="process-card">
+
+                    <span class="step-number">01</span>
+
+                    <h3>Aprendizaje</h3>
+
+                    <p>
+                        Se entrena el modelo con el conjunto de imágenes LSUN Cat Dataset. Mediante una red generativa antagónica GAN
+                    </p>
+
+                </article>
+
+
+                <article class="process-card">
+
+                    <span class="step-number">02</span>
+
+                    <h3>Generación</h3>
+
+                    <p>
+                      Se almacena en Amazon S3 y se carga en AWS SageMaker con GPU. Desde Python se ejecuta el código necesario para utilizar la red neuronal.
+                    </p>
+
+                </article>
+
+
+                <article class="process-card">
+
+                    <span class="step-number">03</span>
+
+                    <h3>Exploración</h3>
+
+                    <p>
+                      StyleGAN genera nuevas imágenes a partir de patrones aprendidos durante su entrenamiento
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+          <!-- Paguina 5 Video  -->
+  <section id="video" class="video-section">
+    <div class="video-container">
+        <h2> Quieres ver mas Gatos virtuales?</h2>
+        <div class="video-wrapper">
+            <iframe
+                src="https://www.youtube.com/embed/3rmarsQvkAQ"
+                title="Video sobre generación de gatos con inteligencia artificial"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Pie de paguina -->
+    <footer class="site-footer">
+
+        <a href="#inicio" class="brand footer-brand">
+            ✳ Incluso la inteligencia artificial necesita Gatos
+        </a>
+
+        <p>
+            Imagenes falsas para necesidades reales 
+        </p>
+
+        <a href="https://thesecatsdonotexist.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            These Cats Do Not Exist ↗
+
+        </a>
+
+    </footer>
+
+
+    <!-- Imagenes -->
+    <dialog id="lightbox" class="lightbox">
+
+        <button id="closeLightbox"
+                class="lightbox-close"
+                aria-label="Cerrar">
+
+            ×
+
+        </button>
+
+        <img id="lightboxImage" src="" alt="Gato imaginario">
+
+        <p id="lightboxCaption"></p>
+
+    </dialog>
+
+</body>
+</html>
