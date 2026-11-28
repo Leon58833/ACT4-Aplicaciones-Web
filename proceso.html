@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proceso de generación de gatos mediante StyleGAN">
+    <title>Cómo Funciona - Felinos Imaginarios</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <a href="index.html" class="brand">
+        <span class="brand-icon">✳</span>
+        THIS CATS DOES NOT EXIST
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="proyecto.html">El Proyecto</a>
+        <a href="proceso.html">Cómo Funciona</a>
+        <a href="bibliografia.html">Bibliografía</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- Proceso de generación -->
+
+    <section class="process-section section">
+
+        <p class="eyebrow">UNA MIRADA AL PROCESO</p>
+
+        <h2>
+            De los datos a la <em>imagen</em>
+        </h2>
+
+        <div class="process-cards">
+
+            <article class="process-card">
+
+                <span class="step-number">01</span>
+
+                <h3>Aprendizaje</h3>
+
+                <p>
+                    Se entrena el modelo con el conjunto de imágenes
+                    LSUN Cat Dataset mediante una red generativa
+                    antagónica (GAN).
+                </p>
+
+            </article>
+
+            <article class="process-card">
+
+                <span class="step-number">02</span>
+
+                <h3>Generación</h3>
+
+                <p>
+                    Se almacena en Amazon S3 y se carga en AWS
+                    SageMaker con GPU. Desde Python se ejecuta
+                    el código necesario para utilizar la red neuronal.
+                </p>
+
+            </article>
+
+            <article class="process-card">
+
+                <span class="step-number">03</span>
+
+                <h3>Exploración</h3>
+
+                <p>
+                    StyleGAN genera nuevas imágenes a partir
+                    de patrones aprendidos durante su entrenamiento.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Video -->
+
+    <section id="video" class="video-section">
+
+        <div class="video-container">
+
+            <h2>¿Quieres ver más gatos virtuales?</h2>
+
+            <div class="video-wrapper">
+
+                <iframe
+                    src="https://www.youtube.com/embed/3rmarsQvkAQ"
+                    title="Video sobre generación de gatos con inteligencia artificial"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <a href="index.html" class="brand footer-brand">
+        ✳ Incluso la inteligencia artificial necesita Gatos
+    </a>
+
+    <p>Imágenes falsas para necesidades reales</p>
+
+    <a href="https://thesecatsdonotexist.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+        These Cats Do Not Exist ↗
+    </a>
+
+</footer>
+
+</body>
+</html>
