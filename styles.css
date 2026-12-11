@@ -587,9 +587,61 @@ h2 {
     .bibliografia {
         padding: 45px 4%;
     }
-
+    
     .bibliografia-intro h2 {
         font-size: 2.1rem;
     }
 }
 
+
+/* Lista */
+
+.metodologia-section {
+    padding: 70px 10%;
+    background-color: var(--cream);
+}
+
+.metodologia-contenido {
+    max-width: 900px;
+    margin: auto;
+}
+
+.metodologia-contenido h2 {
+    margin-bottom: 20px;
+}
+
+.metodologia-contenido h3 {
+    margin-top: 30px;
+    color: var(--forest);
+    font-family: "Playfair Display", serif;
+    font-size: 1.6rem;
+}
+
+.metodologia-contenido p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.lista-ventajas {
+    padding-left: 25px;
+    color: var(--ink);
+}
+
+.lista-ventajas li {
+    padding: 10px 0;
+    line-height: 1.7;
+}
+
+.lista-ventajas li::marker {
+    color: var(--leaf);
+}
+
+.lista-ventajas strong {
+    color: var(--forest);
+}
+
+@media (max-width: 560px) {
+    .metodologia-section {
+        padding: 45px 6%;
+    }
+}
